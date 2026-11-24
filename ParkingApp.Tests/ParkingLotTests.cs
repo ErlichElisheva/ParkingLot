@@ -17,7 +17,6 @@ namespace ParkingApp.Tests
 
             Assert.Equal(2, result);
         }
-
         [Fact]
         public void ParkCar_UsesTheLastFreeSpot()
         {
