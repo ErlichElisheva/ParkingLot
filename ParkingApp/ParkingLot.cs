@@ -96,6 +96,12 @@ namespace ParkingApp
             }
 
             Car car = spots[index];
+            if(car == null)
+            {
+                Console.WriteLine("not exist car in this place");
+                return -1;
+            }
+              
             Console.WriteLine("Car " + car.GetPlate() + " is leaving spot " + spotNumber + ".");
 
             int fee = CalculateFee(minutes);

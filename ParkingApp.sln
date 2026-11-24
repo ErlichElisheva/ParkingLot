@@ -5,7 +5,7 @@ VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ParkingApp", "ParkingApp\ParkingApp.csproj", "{E358F344-9D1C-429C-A141-FB6645384963}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkingApp.Tests", "ParkingApp.Tests\ParkingApp.Tests.csproj", "{CDC268A9-3D54-46F6-8F5F-792DC3E1006B}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ParkingApp.Tests", "ParkingApp.Tests\ParkingApp.Tests.csproj", "{CDC268A9-3D54-46F6-8F5F-792DC3E1006B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
