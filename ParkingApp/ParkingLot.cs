@@ -105,8 +105,11 @@ namespace ParkingApp
 
         public int CalculateFee(int minutes)
         {
-            int hours = minutes / 60;
-            return hours * hourlyRate;
+            int fee = (minutes / 60)* hourlyRate;
+            if (minutes % 60 != 0)
+                return fee + hourlyRate;
+            else
+                return fee; 
         }
     }
 }
